@@ -42,9 +42,9 @@ gerne med link til https://leasingoverblik.dk/.
 
 De nyeste tal ligger altid på https://leasingoverblik.dk/data/ og opdateres hver morgen. Dette arkiv opdateres ved månedsskifte.
 
-Seneste opdatering: 27. november 2026 (data fra målingen 2026-11-27; månedsarkiv 2026-10 afsluttet; foreløbigt månedsarkiv 2026-11 lagt op).
+Seneste opdatering: 1. december 2026 (data fra målingen 2026-12-01; månedsarkiv 2026-11 lagt op).
 
 Månedsarkiv:
 
-- [2026-11](arkiv/2026-11/) (foreløbig – opdateres med månedens sidste måling)
+- [2026-11](arkiv/2026-11/)
 - [2026-10](arkiv/2026-10/) – bygger på målingen 26. oktober 2026. Udgivelsen stod stille 27.–31. oktober, så der findes ingen senere oktoberudtræk. Det endelige oktobertal for Leasingindekset (99,70 den 31. oktober, −0,22 % i måneden) står i `leasingindeks-endelig.json` og i `data/leasingindeks.csv`.
