@@ -51,9 +51,10 @@ Månedsarkiv:
 
 ### Rettet siden
 
-Arkiverne 2026-10 og 2026-11 er ikke ændret. De viser tallene, som de blev offentliggjort. To ting er siden rettet i de løbende tal på https://leasingoverblik.dk/data/:
+Arkiverne 2026-10 og 2026-11 er ikke ændret. De viser tallene, som de blev offentliggjort. Tre ting er siden rettet i de løbende tal på https://leasingoverblik.dk/data/:
 
 - **Leasingindekset** blev regnet om 26. og 27. december 2026. Oktober er nu 99,66 (før 99,70), og november er 100,42 (før 100,18).
 - **MG4 EV, MGS6 EV og MG Cyberster** står i arkiverne med 36 måneder, men aftalerne løber i 48. Derfor er `totalpris_kr` for lav og `gns_maanedspris_kr` for høj på dem. `annonceret_ydelse_kr` er rigtig.
+- **30 Hyundai-aftaler mangler i begge arkiver**, fordi vi ikke fik dem læst: 25 på Inster med 9.995 kr. ved start og 5 på Ioniq 5 4WD Ultimate med 29.995 kr. ved start. I 2026-11 mangler også 4 aftaler på Toyota Urban Cruiser med forhjulstræk. Alle er med igen fra 27. december 2026. Leasingindekset ovenfor er regnet med Urban Cruiser; Hyundai-aftalerne ændrer det ikke.
 
 Baggrunden står i metodens ændringslog: https://leasingoverblik.dk/metode.html#aendringer
