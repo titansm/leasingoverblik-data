@@ -28,7 +28,7 @@ Hele metoden og forbeholdene: https://leasingoverblik.dk/metode.html
 
 ## Dækning og forbehold
 
-Data dækker de mærker, Leasingoverblik måler (se https://leasingoverblik.dk/datadaekning.html) – ikke alle tilbud i Danmark. Enkelte mærker aflæses manuelt én gang om ugen. Priser kan være ændret, siden de blev målt. Tidligere måneder kan blive rettet, hvis en fejlmåling trækkes tilbage; rettelser står i metodens ændringslog.
+Data dækker de mærker, Leasingoverblik måler (se https://leasingoverblik.dk/datadaekning.html) – ikke alle tilbud i Danmark. Tesla læses normalt én gang om ugen, de øvrige mærker hver morgen. Priser kan være ændret, siden de blev målt. Tidligere måneder kan blive rettet, hvis en fejlmåling trækkes tilbage; rettelser står i metodens ændringslog.
 
 ## Licens og kildeangivelse
 
@@ -42,9 +42,18 @@ gerne med link til https://leasingoverblik.dk/.
 
 De nyeste tal ligger altid på https://leasingoverblik.dk/data/ og opdateres hver morgen. Dette arkiv opdateres ved månedsskifte.
 
-Seneste opdatering: 1. december 2026 (data fra målingen 2026-12-01; månedsarkiv 2026-11 lagt op).
+Seneste opdatering: 1. december 2026 (data fra målingen 2026-12-01; månedsarkiv 2026-11 lagt op). Noten om rettelser nedenfor er fra 27. december 2026.
 
 Månedsarkiv:
 
-- [2026-11](arkiv/2026-11/)
+- [2026-11](arkiv/2026-11/) – det endelige novembertal for Leasingindekset (100,18 den 30. november, +0,48 % i måneden) står i `leasingindeks-endelig.json`.
 - [2026-10](arkiv/2026-10/) – bygger på målingen 26. oktober 2026. Udgivelsen stod stille 27.–31. oktober, så der findes ingen senere oktoberudtræk. Det endelige oktobertal for Leasingindekset (99,70 den 31. oktober, −0,22 % i måneden) står i `leasingindeks-endelig.json` og i `data/leasingindeks.csv`.
+
+### Rettet siden
+
+Arkiverne 2026-10 og 2026-11 er ikke ændret. De viser tallene, som de blev offentliggjort. To ting er siden rettet i de løbende tal på https://leasingoverblik.dk/data/:
+
+- **Leasingindekset** blev regnet om 26. og 27. december 2026. Oktober er nu 99,66 (før 99,70), og november er 100,42 (før 100,18).
+- **MG4 EV, MGS6 EV og MG Cyberster** står i arkiverne med 36 måneder, men aftalerne løber i 48. Derfor er `totalpris_kr` for lav og `gns_maanedspris_kr` for høj på dem. `annonceret_ydelse_kr` er rigtig.
+
+Baggrunden står i metodens ændringslog: https://leasingoverblik.dk/metode.html#aendringer
