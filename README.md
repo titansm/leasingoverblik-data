@@ -42,10 +42,13 @@ gerne med link til https://leasingoverblik.dk/.
 
 De nyeste tal ligger altid på https://leasingoverblik.dk/data/ og opdateres hver morgen. Dette arkiv opdateres ved månedsskifte.
 
-Seneste opdatering: 1. december 2026 (data fra målingen 2026-12-01; månedsarkiv 2026-11 lagt op). Noten om rettelser nedenfor er fra 27. december 2026.
+Seneste opdatering: 1. januar 2027 (data fra målingen 2027-01-01; månedsarkiv 2026-12 lagt op). Noten om rettelser nedenfor er fra 27. december 2026.
+
+Nyt siden sidst: `alle-aftaler.csv` har fået kolonnen `aarlig_pris_pct_af_nypris_ved_15000_km`, og `elbilafgift-2027.csv` har fået `forbehold_afgift_2027`. Begge står sidst i filen.
 
 Månedsarkiv:
 
+- [2026-12](arkiv/2026-12/) – det endelige decembertal for Leasingindekset (99,94 den 31. december, −0,48 % i måneden) står i `leasingindeks-endelig.json`. Kolonnen `senest_set` viser, hvornår prisen sidst er læst: 46 Toyota-aftaler og 54 BMW-aftaler er fra 28. december, og begge mærker kom med nye priser lige efter.
 - [2026-11](arkiv/2026-11/) – det endelige novembertal for Leasingindekset (100,18 den 30. november, +0,48 % i måneden) står i `leasingindeks-endelig.json`.
 - [2026-10](arkiv/2026-10/) – bygger på målingen 26. oktober 2026. Udgivelsen stod stille 27.–31. oktober, så der findes ingen senere oktoberudtræk. Det endelige oktobertal for Leasingindekset (99,70 den 31. oktober, −0,22 % i måneden) står i `leasingindeks-endelig.json` og i `data/leasingindeks.csv`.
 

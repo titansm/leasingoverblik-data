@@ -1,0 +1,20 @@
+{
+ "maaned": {
+  "maaned": "2026-12",
+  "dato": "2026-12-31",
+  "indeks": 99.94,
+  "aendring_pct": -0.48,
+  "navn": "december 2026",
+  "foreloebig": false,
+  "maaledage": 31,
+  "billigere": 173,
+  "dyrere": 68,
+  "modeller_med_aendring": 24,
+  "modeller": 128,
+  "aftaler": 2319,
+  "median_pris": 5137
+ },
+ "basis": "2026-07-19",
+ "kilde": "Leasingoverblik.dk",
+ "license": "CC BY 4.0"
+}
